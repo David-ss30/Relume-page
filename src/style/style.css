@@ -1,0 +1,127 @@
+header{
+    width: 100%;
+    height: 72px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 64px;
+    padding-right: 64px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 26px;
+    
+    
+}
+.links > img{
+    width: 20px;
+    height: 20px;
+}
+header > button{
+    border: 1px solid black;
+    width: 88px;
+    height: 40px;
+    color: white;
+    background-color: black;
+    
+    
+} 
+header > img{
+    width: 86px;
+    height: 36px;
+    
+    
+    
+}
+main{
+    padding-top: 50px;
+    padding-left: 64px;
+    padding-right: 64px;
+    font-family: "Roboto", sans-serif;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 24px;
+}
+main > h1{
+    
+    width: 768px;
+    height: 134px;
+    font-size: 56px;
+}
+main > p{
+    
+    font-size: 18px;
+    width: 768px;
+    height: 81px;
+}
+main > img{
+    width: 1280px;
+    height: 720px;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding-bottom: 80px;
+}
+.buttons > button{
+    border: 1px solid black;
+    width: 96px;
+    height: 48px;
+    
+
+}
+#button1{
+    background-color: black;
+    color: white;
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+.topo-footer{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 80px;
+    padding-left: 80px;
+    padding-right: 100px;
+    padding-bottom: 80px;
+}
+.topo-footer > img{
+    width: 84px;
+    height: 36px;
+}
+.links-footer{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 14px;
+}
+.Link-redes{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 24px;
+    height: 24px;
+}
+.footerfinal{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 80px;
+    padding-top: 32px;
+    border-top: 1px solid black;
+    width: 90%;
+    margin: 20px auto;
+}
